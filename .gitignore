@@ -1,0 +1,23 @@
+# Windows 自动生成
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.bak
+*.log
+
+# 本地测试
+test/
+temp/
+scratch/
